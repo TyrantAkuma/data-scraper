@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Output & state files
+checkpoint.json
+output/
+
+# Temporary & insurance research files
+ai_insurance*
+reddit_ai_insurance*
+gather_ai_insurance.py
+arctic_shift_scraper.py
