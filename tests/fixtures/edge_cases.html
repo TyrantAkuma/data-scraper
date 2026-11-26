@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="https://example.com/base/path/">
+  <title>Edge Cases</title>
+</head>
+<body>
+  <!-- Empty elements and whitespace -->
+  <div class="empty-div"></div>
+  <span class="whitespace-only">    </span>
+  <p class="null-text"></p>
+
+  <!-- Deeply nested tags -->
+  <div class="nest-1"><div class="nest-2"><div class="nest-3"><div class="nest-4"><div class="nest-5"><div class="nest-6"><div class="nest-7"><div class="nest-8"><div class="nest-9"><div class="nest-10"><span class="deep-target">Deep Treasure</span></div></div></div></div></div></div></div></div></div></div>
+
+  <!-- Duplicate classes and attributes -->
+  <a href="../relative/target.html" class="link-item link-item" data-code="X99">Relative Link with Base</a>
+  <a href="/root/path.html" class="link-item">Root Relative Link</a>
+  <a href="https://other.com/abs.html" class="link-item">Absolute Link</a>
+
+  <!-- Item with missing fields -->
+  <div class="card-item">
+    <h4 class="card-title">Full Card</h4>
+    <span class="card-tag">Alpha</span>
+    <span class="card-tag">Beta</span>
+    <span class="card-price">$10.00</span>
+  </div>
+  <div class="card-item">
+    <h4 class="card-title">Partial Card (No Price)</h4>
+    <!-- Missing price and tags -->
+  </div>
+</body>
+</html>

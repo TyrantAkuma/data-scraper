@@ -1,0 +1,17 @@
+{
+  "name": "sample_json_job",
+  "start_urls": ["http://127.0.0.1:0/data_table.html"],
+  "item_selector": "table.financial-data tbody tr",
+  "fields": {
+    "ticker": "td.ticker::text",
+    "company": "td.company::text",
+    "price": {
+      "selector": "td.price::text",
+      "type": "float"
+    }
+  },
+  "output": {
+    "format": "csv",
+    "file": "stocks.csv"
+  }
+}

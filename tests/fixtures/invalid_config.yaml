@@ -1,0 +1,11 @@
+# Deliberately broken YAML syntax with bad indentation and invalid regex
+name: broken_config
+request:
+  timeout: "not-a-number"
+  headers:
+    - this_is_a_list_not_a_dict
+extraction:
+  fields:
+    bad_field:
+      selector: "h1"
+      regex: "(unclosed_parenthesis[a-z"

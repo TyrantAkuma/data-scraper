@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Malformed Page Demo</title>
+</head>
+<body>
+  <div>
+    <h1>Broken HTML & Special Characters
+    <p>This paragraph is unclosed and has an unescaped ampersand: AT&T & Verizon.
+    <div>
+      <a href=/item?id=123&ref=test class=item-link>Unquoted Attribute Link</a>
+      <span class="price">€49.99 / ¥6,500</span>
+      <span class="emoji">🚀✨ Web Scraping 100%</span>
+      <span class="cyrillic">Привет, мир!</span>
+    </div>
+    <script>
+      var fakeHtml = "<div><p>This should not be extracted as text</p></div>";
+    </script>
+    <style>
+      .hidden { display: none; }
+    </style>
+    <ul>
+      <li>Item 1
+      <li>Item 2
+      <li>Item 3
+    <!-- Unclosed comment tag or broken markup below
